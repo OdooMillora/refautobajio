@@ -30,6 +30,22 @@
                             <field name="client_order_ref"/>
                         </group>
                         </group>
+                        <separator string="Facturas AZ"/>
+                    <field name="x_studio_facturas_az" widget="section_and_note_one2many">
+                            <list editable="bottom">
+                            <field optional="show" name="x_name"/>
+                            <field optional="show" name="x_studio_documento"/>
+                            <field optional="show" name="x_studio_origen"/>
+                            <field optional="show" name="x_studio_tipo"/>
+                                <!-- El campo invisible del nombre -->
+                            <field name="x_studio_archivo_filename" invisible="1"/>
+                            <!-- El campo de archivo, enlazado al campo del nombre -->
+                            <field name="x_studio_archivo" widget="file" filename="x_studio_archivo_filename"/>
+                                <field optional="show" name="x_studio_status"/>
+
+
+                            </list>
+                        </field>
                     </page>
 
                 <page string="Envío y Comisiones" name="envio_comisiones">
